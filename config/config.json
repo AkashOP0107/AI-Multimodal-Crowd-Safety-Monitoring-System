@@ -1,0 +1,10 @@
+{
+  "fps": 2,
+  "yolo_weights": "weights/yolov8s.pt",
+  "behaviour_model": "weights/panic_classifier.pkl",
+  "risk_model": "weights/risk_rf.pkl",
+  "blur_faces": false,
+  "alert_channels": ["dashboard"],
+  "alert_threshold": "danger",
+  "confidence_threshold": 0.1
+}
